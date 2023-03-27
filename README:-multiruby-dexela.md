@@ -24,12 +24,12 @@ We start by running `find-orientations`. For the monolithic case without distort
 ```
 hexrd find-orientations mruby_config_monolithic.yml
 ```
-In the case above, we changed the analysis name to `mruby_monolithic`. This produces the following outputs, noting that the active material is `ruby`, which gets appended to the analysis name for several of the files.
+In the case above, we changed the analysis name to `mruby_monolithic`, and the selected material is `ruby`. This produces the following outputs:
 * a log file: `find-orientations_mruby_monolithic_ruby.log`
 * accepted orientations file: `accepted_orientations_mruby_monolithic_ruby.dat`
 * scored orientations:  `scored_orientations_mruby_monolithic_ruby.npz`
 * the eta-omega maps: `mruby_monolithic_ruby_eta-ome_maps.npz`
-* a folder: `mruby_monolithic`
+* a folder: `mruby_monolithic`, containing a single `grains.out` file with orientations for the accepted 
 
 Run fit-grains followed by script calibrate_instrument_from_rotation_series.py
 Start by running find-orientations and fit-grains using the current instrument. For example, with 
