@@ -20,9 +20,19 @@ The instrument files are:
 The other configuration files include parameters for materials, images, and inputs for _find-orientations_ and _fit-grains_.
 ## Running
 ### Command Line
+We start by running `find-orientations`. For the monolithic case without distortion, run: 
+```
+hexrd find-orientations mruby_config_monolithic.yml
+```
+In the case above, we changed the analysis name to `mruby_monolithic`. This produces 
+* a log file: `find-orientations_mruby_monolithic_ruby.log`
+* accepted orientations file: `accepted_orientations_mruby_monolithic_ruby.dat`
+* scored orientations:  `scored_orientations_mruby_monolithic_ruby.npz`
+* the eta-omega maps: `mruby_monolithic_ruby_eta-ome_maps.npz`
+* a folder: `mruby_monolithic`
+
 Run fit-grains followed by script calibrate_instrument_from_rotation_series.py
 Start by running find-orientations and fit-grains using the current instrument. For example, with 
-
 
 ### GUI
 ## Results
