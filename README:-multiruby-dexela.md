@@ -24,7 +24,7 @@ We start by running `find-orientations`. For the monolithic case without distort
 ```
 hexrd find-orientations mruby_config_monolithic.yml
 ```
-In the case above, we changed the analysis name to `mruby_monolithic`. This produces 
+In the case above, we changed the analysis name to `mruby_monolithic`. This produces the following outputs, noting that the active material is `ruby`, which gets appended to the analysis name for several of the files.
 * a log file: `find-orientations_mruby_monolithic_ruby.log`
 * accepted orientations file: `accepted_orientations_mruby_monolithic_ruby.dat`
 * scored orientations:  `scored_orientations_mruby_monolithic_ruby.npz`
