@@ -28,6 +28,7 @@ The data is for a single ruby crystal.
 
 To run the completeness study:
 ```
+mkdir cstudy
 hexrd fit-grains cstudy.yml
 ```
 The completeness results are shown in the table below.
@@ -44,4 +45,11 @@ to fit all the grain data.
   | sf=5%  | 1.000000 | 1.000000 | 1.000000 | 1.000000 | 0.296296 |
   | sf=10% | 1.000000 | 1.000000 | 1.000000 | 1.000000 | 0.296296 |
 ```
-## Grain Refinement
+## Multiple Scans
+To run this example:
+```
+mkdir ruby
+hexrd fit-grains ruby-config.yml
+```
+
+
