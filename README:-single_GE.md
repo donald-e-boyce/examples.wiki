@@ -10,7 +10,7 @@ The third option is the parameter `tth_max`, which sets the maximum value of two
 It's values can be
 _true_, _false_, or a positive value; if value is _true_, then the value is set to the largest two theta on the detector.
 **Currently, if the value of not _false_, this overrides the structure factor parameter.**
-**Since you can get the same effect using the `dmin` parameter, we recommend setting this to _false_.**
+**Since you can get the same effect using the `dmin` parameter, we recommend setting the _tth_max_ parameter to _false_.**
 
 * **Multiple Config documents**.
 This is a feature of the command line interface. If there are multiple documents in the config file, they are read in sequence, and each subsequent document provides updates to the previous one. In that way, all of the required parameters are in the first document, and for subsequent documents you only have to specify values that are different.
