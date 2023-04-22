@@ -22,7 +22,7 @@ This is a feature of the command line interface. If there are multiple documents
 
 ## Completeness Study
 In the completeness study, we vary both the `dmin` (minimum lattice spacing) parameter and the `sfac` parameter (structure factor).
-We vary the `dmin` parameter for values 0.75 (all HKLs), 0.8 (all rings that are entirely on the detector), 1.0, 1.5 and 1.6 (excluding all rings except the six used to find orientations.
+We vary the `dmin` parameter for values 0.75 (all HKLs), 0.8 (all rings that are entirely on the detector), 1.0, 1.5 and 1.6 (excluding all rings except the six used for indexing).
 
 The data is for a single ruby crystal. 
 
