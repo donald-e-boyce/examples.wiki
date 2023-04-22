@@ -1,10 +1,19 @@
 ****The single_GE example. There are two examples in this folder. The first is a completeness study. It examines the effect on completeness of changing the selected HKLs in a systematic way The second is grain refinement. In the example, we conduct a sequence of grain refinements, each using the previous result as an initial guess.
 
 These examples illustrate the following features of hexrd:
-* **HKL selection**. considerations: full ring on panel, high structure factor (or powder intensity if appropriate), more rings take longer.
-Choices based on `dmin`, sets the number of HKLs on instantiation of the materials. whereas other parameter set _exclusions_, i.e. HKLs are marked inactive. Also number of HKLs--more takes more time.
+* **HKL selection**. For the command line, the `dmin` parameter is set in the _material_ section of the config file;
+it's value is a cutoff for the lattice spacing, and it determines how many HKLs are available.
+Also in the material section is the `min_sfac_ratio` parameter; it sets a lower limit on the structure factor.
+It's value is a proportion of the largest structure factor. So a value of 0.05 would eliminate (mark as inactive) 
+any HKL with a structure factor less than 5% of the maximum structure factor. 
+The third option is the parameter `tth_max`, which sets the maximum value of two theta and is in the _fit-grains_ section of the config file. 
+It's values can be
+_true_, _false_, or a positive value; if value is _true_, then the value is set to the largest two theta on the detector.
+**Currently, if the value of not _false_, this overrides the structure factor parameter.**
+**Since you can get the same effect using the `dmin` parameter, we recommend setting this to _false_.**
+
 * **Multiple Config documents**.
-This is a feature of the command line interface. If there are multiple documents in the config file, they are read in sequence, and each document is updates the previous one. In that way, all of the required parameters are in the first document, and for subsequent documents you only have to specify values that are different.
+This is a feature of the command line interface. If there are multiple documents in the config file, they are read in sequence, and each subsequent document provides updates to the previous one. In that way, all of the required parameters are in the first document, and for subsequent documents you only have to specify values that are different.
 
 ## Completeness Study
 In the completeness study, we vary both the `dmin` (minimum lattice spacing) parameter and the `sfac` parameter (structure factor).
