@@ -1,4 +1,9 @@
-****The single_GE example. There are two examples in this folder. The first is a completeness study. It examines the effect on completeness of changing the selected HKLs in a systematic way The second is grain refinement. In the example, we conduct a sequence of grain refinements, each using the previous result as an initial guess.
+This example uses several scans for a single ruby crystal.
+There are two YAML config files available to run.
+The first is a completeness study, `cstudy.yml`.
+It examines the effect on completeness of changing the selected HKLs in a systematic way.
+The second shows multiple scans on the same grain. 
+There are six different imageseries files for the scans, and each is used to fit the grain.
 
 These examples illustrate the following features of hexrd:
 * **HKL selection**. For the command line, the `dmin` parameter is set in the _material_ section of the config file;
