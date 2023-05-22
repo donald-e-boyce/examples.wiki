@@ -2,8 +2,8 @@ This example uses several scans for a single ruby crystal.
 There are two YAML config files available to run.
 The first is a completeness study, `cstudy.yml`.
 It examines the effect on completeness of changing the selected HKLs in a systematic way.
-The second shows multiple scans on the same grain. 
-There are six different imageseries files for the scans, and each is used to fit the grain.
+The second example, `ruby_config.yml`, shows multiple scans on the same grain. 
+There are six different imageseries files for the scans, and each is used to refit the grain using the previous result as an initial guess.
 
 These examples illustrate the following features of hexrd:
 * **HKL selection**. Using the command line interface (CLI), the `dmin` parameter is set in the _material_ section of the config file;
